@@ -1,0 +1,24 @@
+[
+  {
+    "id": "E01",
+    "answer": "supported",
+    "citations": [
+      "P1"
+    ],
+    "queue": 0
+  },
+  {
+    "id": "E02",
+    "answer": "supported",
+    "citations": [
+      "P2"
+    ],
+    "queue": 0
+  },
+  {
+    "id": "E03",
+    "answer": "abstained",
+    "citations": [],
+    "queue": 0
+  }
+]
