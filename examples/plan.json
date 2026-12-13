@@ -1,0 +1,27 @@
+[
+  {
+    "id": "E01",
+    "question": "How far ahead must I book?",
+    "answer": "supported",
+    "citations": [
+      "P1"
+    ],
+    "queue": 0
+  },
+  {
+    "id": "E02",
+    "question": "Can I cancel an hour before?",
+    "answer": "supported",
+    "citations": [
+      "P2"
+    ],
+    "queue": 0
+  },
+  {
+    "id": "E03",
+    "question": "What is the cancellation fee?",
+    "answer": "abstained",
+    "citations": [],
+    "queue": 1
+  }
+]
